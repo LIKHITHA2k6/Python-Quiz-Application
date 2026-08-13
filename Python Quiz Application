@@ -1,0 +1,36 @@
+# Python Quiz Application
+
+questions = {
+    "What is the extension of a Python file?": ".py",
+    "Which keyword is used to create a function?": "def",
+    "Which data type stores True or False?": "bool",
+    "Which symbol is used for comments?": "#",
+    "Which loop is used to repeat while a condition is true?": "while"
+}
+
+score = 0
+
+print("===== PYTHON QUIZ =====")
+
+for question, answer in questions.items():
+
+    print("\n" + question)
+
+    user_answer = input("Your answer: ")
+
+    if user_answer.lower() == answer.lower():
+        print("Correct!")
+        score += 1
+    else:
+        print("Wrong!")
+        print("Correct answer:", answer)
+
+print("\n===== RESULT =====")
+print("Your score:", score, "/", len(questions))
+
+if score == len(questions):
+    print("Excellent! 🎉")
+elif score >= 3:
+    print("Good job! 👍")
+else:
+    print("Keep practicing! 💪")
